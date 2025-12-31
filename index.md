@@ -81,3 +81,7 @@ BounceBrowser respects your privacy:
 - **No analytics**: We do not track your usage
 - **No network requests**: The app works entirely offline
 - **Local storage only**: Your rules are stored only on your device
+
+## Contact
+
+If you have any questions, feedback, or encounter an issue with the app, feel free to reach out at motorsportswidgets@gmail.com. I’ll be happy to assist you and consider your suggestions for future improvements.
